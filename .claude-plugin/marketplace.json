@@ -1,0 +1,23 @@
+{
+  "name": "mvp-saas-mds",
+  "owner": {
+    "name": "diax7"
+  },
+  "description": "MVP-SaaS-MDs: a two-phase methodology for building SaaS MVP websites. Phase 1 brainstorms an idea into a detailed BRD; Phase 2 generates the supporting markdown files Claude Code uses day-to-day.",
+  "plugins": [
+    {
+      "name": "mvp-saas-mds",
+      "source": "./plugins/mvp-saas-mds",
+      "description": "Two-phase SaaS MVP scaffolding. Brainstorm an idea into a BRD with /mvp-saas-mds:mvp-brd, then generate project docs with /mvp-saas-mds:mvp-mds.",
+      "version": "1.0.0",
+      "author": {
+        "name": "diax7"
+      },
+      "homepage": "https://github.com/diax7/mvp-saas-mds",
+      "repository": "https://github.com/diax7/mvp-saas-mds",
+      "category": "productivity",
+      "keywords": ["mvp", "saas", "brd", "scaffold", "prototype", "demo"],
+      "tags": ["mvp", "saas", "scaffold", "brd", "documentation"]
+    }
+  ]
+}

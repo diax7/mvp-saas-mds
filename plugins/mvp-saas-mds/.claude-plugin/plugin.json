@@ -1,0 +1,12 @@
+{
+  "name": "mvp-saas-mds",
+  "description": "Two-phase methodology for SaaS MVP websites: /mvp-saas-mds:mvp-brd brainstorms an idea into a detailed Business Requirements Document; /mvp-saas-mds:mvp-mds generates supporting project markdowns (CLAUDE.md, README.md, ARCHITECTURE.md, DECISIONS.md, ROADMAP.md). MVPs use mock JSON data + localStorage + role-switching login cards.",
+  "version": "1.0.0",
+  "author": {
+    "name": "diax7"
+  },
+  "homepage": "https://github.com/diax7/mvp-saas-mds",
+  "repository": "https://github.com/diax7/mvp-saas-mds",
+  "license": "MIT",
+  "keywords": ["mvp", "saas", "brd", "scaffold", "prototype", "demo", "investor-demo"]
+}
